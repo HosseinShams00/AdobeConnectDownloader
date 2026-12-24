@@ -98,9 +98,16 @@
 
 ---
 
-### مرحله ۱ — افزودن لینک کلاس
+### مرحله ۱ — نصب ابزارهای مورد نیاز (در صورت مفقود بودن) و افزودن لینک کلاس
 
-پس از اجرای برنامه، لینک جلسهٔ ضبط‌شده را مستقیم در نوار بالای صفحه پیست کرده و روی **`افزودن به صف`** کلیک کنید.
+اگر برای اولین بار برنامه را اجرا می‌کنید یا هرکدام از سه فایل **`Tools\ffmpeg.exe`**، **`Tools\swfrender.exe`** یا **`Not Available Video.png`** کنار فایل اجرایی برنامه نباشد، وضعیت نوار بالا به **`نیاز به آماده‌سازی`** تغییر می‌کند و پنجرهٔ زیر باز می‌شود:
+
+![مرحله ۱ - دانلود ابزارهای کمکی](docs/image_tools.png)
+
+- **روش خودکار (توصیه‌شده در نسخهٔ 3.0.0.0 به بعد):** روی چیپ **`نیاز به آماده‌سازی`** در نوار بالا یا دکمهٔ **`بررسی ابزارها`** در بخش ابزارهای سریع کلیک کنید و در پنجرهٔ بالا دکمهٔ **`تأیید و دانلود ابزارها`** را بزنید تا فایل `Adobe.Connect.Downloader.Tools.rar` با تأیید شما از گیت‌هاب دانلود و کنار برنامه استخراج شود.
+- **روش دستی:** فایل **`Adobe.Connect.Downloader.Tools.rar`** را از [صفحه Releases](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) دانلود کرده و محتویات آن را **دقیقاً در همان پوشه‌ای که فایل `exe` برنامه قرار دارد** اکسترکت کنید. *(در به‌روزرسانی از نسخهٔ قبلی، اگر ابزارها از قبل کنار برنامه هستند نیازی به دانلود مجدد نیست.)*
+
+پس از آماده بودن ابزارها، لینک جلسهٔ ضبط‌شده را مستقیم در نوار بالای صفحه پیست کرده و روی **`افزودن به صف`** کلیک کنید:
 
 ![مرحله ۱ - صفحهٔ اصلی](docs/image1.png)
 
@@ -270,9 +277,16 @@ Note that in some cases, when your instructor starts teaching using tools like a
 
 ---
 
-### Step 1 — Add a Class Link
+### Step 1 — Install Required Tools (if missing) and Add a Class Link
 
-Launch the program, paste your recorded session link directly into the top command bar, and click **`Add to Queue`**.
+If you are running the app for the first time or any of the three required files (**`Tools\ffmpeg.exe`**, **`Tools\swfrender.exe`**, or **`Not Available Video.png`**) are missing next to the executable, the header status changes to **`Setup needed`** and the confirmation dialog below appears:
+
+![Step 1 - Download Missing Tools](docs/image_tools.png)
+
+- **Automatic (recommended, v3.0.0.0+):** Click the **`Setup needed`** chip in the top bar or **`Check Tools`** in the Quick Tools dock, then click **`Confirm & Download Tools`** in the dialog to download and extract `Adobe.Connect.Downloader.Tools.rar` from GitHub with your confirmation.
+- **Manual:** Download **`Adobe.Connect.Downloader.Tools.rar`** from the [Releases page](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) and extract its contents into **the same folder where the `exe` file is located**. *(If updating from a previous version and the tools are already present, you do not need to re-download them.)*
+
+Once the tools are ready, paste your recorded session link directly into the top command bar and click **`Add to Queue`**:
 
 ![Step 1 - Main Window](docs/image1.png)
 
