@@ -95,7 +95,7 @@
 
 پس از اجرای برنامه، لینک جلسهٔ ضبط‌شده را مستقیم در نوار بالای صفحه پیست کرده و روی **`افزودن به صف`** کلیک کنید.
 
-![مرحله ۱ - صفحهٔ اصلی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
+![مرحله ۱ - صفحهٔ اصلی](docs/image1.png)
 
 اگر می‌خواهید **نام سفارشی**، **پوشهٔ ذخیره‌سازی**، گزینهٔ **نادیده گرفتن SSL نامعتبر** یا **افزودن ZIP محلی** را تنظیم کنید، روی دکمهٔ **`گزینه‌ها`** کلیک کنید:
 
@@ -104,7 +104,7 @@
 http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 ```
 
-![مرحله ۱ - گزینه‌های پیشرفته](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
+![مرحله ۱ - گزینه‌های پیشرفته](docs/image2.png)
 
 سپس روی **`افزودن به صف`** کلیک کنید.
 
@@ -118,13 +118,13 @@ http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 
 از نوار بالای برنامه روی دکمهٔ **`ورود خارجی`** کلیک کنید.
 
-![مرحله ۲ - دکمه ورود خارجی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
+![مرحله ۲ - دکمه ورود خارجی](docs/image3.png)
 
 در پنجره مرورگر داخلی باز شده:
 1. آدرس سایت دانشگاه/سازمان خود را وارد کرده، روی **`رفتن`** کلیک کنید و **لاگین** کنید
 2. پس از ورود موفق روی **`جمع‌آوری کوکی‌ها`** کلیک کنید
 
-![مرحله ۲ - مرورگر ورود خارجی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
+![مرحله ۲ - مرورگر ورود خارجی](docs/image4.png)
 
 ---
 
@@ -134,7 +134,7 @@ http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 
 وضعیت پیشرفت، مراحل (دانلود، PDF، صدا و ویدیو)، گزارش فعالیت و دکمه‌های **باز کردن پوشه / پخش** مستقیماً روی کارت هر جلسه نمایش داده می‌شوند:
 
-![مرحله ۳ - پردازش صف](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
+![مرحله ۳ - پردازش صف](docs/image5.png)
 
 ---
 
@@ -142,7 +142,7 @@ http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 
 در بخش **ابزارهای سریع** پایین صفحه می‌توانید به **لینک ZIP**، **دانلود PDF**، تبدیل **FLV → MP4 / MP3** و بررسی ابزارها دسترسی داشته باشید و از نوار بالا تم **سرامیک روشن / تیره** را تغییر دهید:
 
-![حالت سرامیک تیره و ابزار دریافت لینک ZIP](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image6.png)
+![حالت سرامیک تیره و ابزار دریافت لینک ZIP](docs/image6.png)
 
 ---
 
@@ -260,7 +260,7 @@ Note that in some cases, when your instructor starts teaching using tools like a
 
 Launch the program, paste your recorded session link directly into the top command bar, and click **`Add to Queue`**.
 
-![Step 1 - Main Window](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
+![Step 1 - Main Window](docs/image1.png)
 
 To set a **custom file name**, **save folder**, **Ignore invalid SSL**, or add a **local ZIP**, click **`Options`**:
 
@@ -269,7 +269,7 @@ The link should look like:
 http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 ```
 
-![Step 1 - Options Drawer](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
+![Step 1 - Options Drawer](docs/image2.png)
 
 Click **`Add to Queue`**.
 
@@ -283,13 +283,13 @@ If the session link requires authentication, use this feature.
 
 Click **`External Login`** in the top hero bar.
 
-![Step 2 - External Login Button](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
+![Step 2 - External Login Button](docs/image3.png)
 
 In the built-in browser window:
 1. Enter your university/organization URL, click **`Navigate`**, and **log in**
 2. After successful login, click **`Collect Cookies`**
 
-![Step 2 - External Login Browser](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
+![Step 2 - External Login Browser](docs/image4.png)
 
 ---
 
@@ -299,7 +299,7 @@ After adding all links, click **`Process Queue`**.
 
 Live progress, pipeline stages (Download, PDF, Audio, Video), activity feed, retry badge, and **Open Folder / Play** buttons appear right inside each queue card:
 
-![Step 3 - Live Queue Processing](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
+![Step 3 - Live Queue Processing](docs/image5.png)
 
 ---
 
@@ -307,7 +307,7 @@ Live progress, pipeline stages (Download, PDF, Audio, Video), activity feed, ret
 
 Use the **Quick Tools** dock at the bottom for **ZIP Link**, **PDF Export**, **FLV → MP4 / MP3** conversions, and tool checks, and switch between **Light Pearl / Dark Ceramic** themes from the top bar:
 
-![Dark Ceramic Theme and ZIP Link Modal](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image6.png)
+![Dark Ceramic Theme and ZIP Link Modal](docs/image6.png)
 
 ---
 
