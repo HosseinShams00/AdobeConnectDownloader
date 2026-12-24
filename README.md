@@ -76,12 +76,17 @@
 
 ## 🚀 راهنمای گام‌به‌گام استفاده
 
-> ### 📦 قبل از شروع — نصب ابزارهای مورد نیاز
+> ### 📦 قبل از شروع — نصب ابزارهای مورد نیاز (رفع خطای نبود فایل‌های نیازمندی)
 >
-> **اگر برای اولین بار** برنامه را نصب می‌کنید، علاوه بر فایل اجرایی اصلی، باید فایل **`Adobe.Connect.Downloader.Tools.rar`** را نیز از [صفحه Releases](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) دانلود کنید.
-> پس از دانلود، محتویات آن را در **همان پوشه‌ای که فایل `exe` برنامه قرار دارد** اکسترکت کنید.
+> برای پردازش ویدیو، صدا و اسلایدها، وجود سه فایل زیر کنار فایل اجرایی برنامه ضروری است:
+> - `Tools\ffmpeg.exe`
+> - `Tools\swfrender.exe`
+> - `Not Available Video.png`
 >
-> *(در نسخهٔ **3.0.0.0** به بعد، اگر این فایل‌ها کنار برنامه نباشند، برنامه با **تأیید خود شما** فایل `Adobe.Connect.Downloader.Tools.rar` را از گیت‌هاب دانلود و استخراج می‌کند.)*
+> اگر هرکدام از این فایل‌ها موجود نباشند، وضعیت نوار بالا به **`نیاز به آماده‌سازی`** تغییر می‌کند. دو روش برای دریافت آن‌ها وجود دارد:
+>
+> 1. **روش خودکار (توصیه‌شده در نسخهٔ 3.0.0.0 به بعد):** روی چیپ **`نیاز به آماده‌سازی`** در نوار بالا یا دکمهٔ **`بررسی ابزارها`** در بخش ابزارهای سریع کلیک کنید (یا شروع صف را بزنید). در پنجرهٔ بازشده پس از نمایش فایل‌های مفقود، روی **`تأیید و دانلود ابزارها`** کلیک کنید تا فایل **`Adobe.Connect.Downloader.Tools.rar`** با تأیید شما از آخرین رلیز گیت‌هاب دانلود و کنار برنامه استخراج شود.
+> 2. **روش دستی:** فایل **`Adobe.Connect.Downloader.Tools.rar`** را از [صفحه Releases](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) دانلود کرده و محتویات آن را **دقیقاً در همان پوشه‌ای که فایل `exe` برنامه قرار دارد** اکسترکت کنید.
 >
 > **اگر صرفاً برنامه را به‌روزرسانی کرده‌اید**، نیازی به دانلود مجدد این فایل نیست و همان نسخه قبلی کافی است — مگر اینکه در یادداشت‌های نسخه جدید به‌صراحت اعلام شده باشد.
 
@@ -243,12 +248,17 @@ In Adobe Connect, audio, webcam, screen share, and PDFs are transmitted as separ
 
 ## 🚀 Step-by-Step Guide
 
-> ### 📦 Before You Start — Install Required Tools
+> ### 📦 Before You Start — Install Required Tools (Fixing Missing Files)
 >
-> **First-time users** must download the **`Adobe.Connect.Downloader.Tools.rar`** file from the [Releases page](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) in addition to the main executable.
-> Extract its contents into **the same folder where the `exe` file is located**.
+> Three helper files are required next to the executable for audio, video, and slide processing:
+> - `Tools\ffmpeg.exe`
+> - `Tools\swfrender.exe`
+> - `Not Available Video.png`
 >
-> *(Starting from **v3.0.0.0**, if these files are missing, the app can automatically download and extract `Adobe.Connect.Downloader.Tools.rar` from GitHub **with your explicit confirmation**.)*
+> If any of these files are missing, the header status chip changes to **`Setup needed`**. You can install them in either of two ways:
+>
+> 1. **Automatic (recommended, v3.0.0.0+):** Click the **`Setup needed`** chip in the top bar or **`Check Tools`** in the Quick Tools dock (or start processing the queue). In the confirmation dialog, click **`Confirm & Download Tools`** to download and extract **`Adobe.Connect.Downloader.Tools.rar`** from the latest GitHub release with your confirmation.
+> 2. **Manual:** Download **`Adobe.Connect.Downloader.Tools.rar`** from the [Releases page](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) and extract its contents into **the same folder where the `exe` file is located**.
 >
 > **If you are only updating the program**, there is no need to re-download this file — your existing copy is sufficient, unless the release notes explicitly state otherwise.
 
