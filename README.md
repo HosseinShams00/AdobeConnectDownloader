@@ -38,6 +38,8 @@
 
 > 🔒 **وضعیت سورس‌کد:** از نسخهٔ **2.0.0.0** به بعد، سورس‌کد نسخه‌های جدیدتر برنامه به‌صورت متن‌باز (Open Source) منتشر **نمی‌شود** و صرفاً فایل‌های پابلیش‌شده (آمادهٔ اجرا) در بخش Releases در دسترس خواهند بود.
 
+> ⏳ **نکته دربارهٔ متد دانلود جایگزین:** در جلساتی که دسترسی به فایل ZIP و حالت آفلاین فعال نباشد، برنامه از متد دانلود جدید (دریافت مستقیم اطلاعات از سرورهای ادوبی کانکت) استفاده می‌کند. توجه داشته باشید که **این متد کندتر از دانلود ZIP است و برای دانلود جلسات به زمان طولانی‌تری نیاز دارد.**
+
 > 🚫 **گزارش مشکل و پشتیبانی:** **همچنین خواهشا از پیام دادن و تماس گرفتن با شماره ی شخصی بنده خود داری کنید و صرفا از طریق تب issues ثبت مشکل کنید با تشکر** — [ثبت مشکل در تب Issues](https://github.com/HosseinShams00/AdobeConnectDownloader/issues)
 
 ---
@@ -202,6 +204,8 @@ This application is built **solely to help students** — especially those who n
 > ⚠️ **User Responsibility:** Any misuse of this program is strictly the responsibility of the user, and the author assumes no liability for improper use.
 
 > 🔒 **Source Code Availability:** Starting from version **2.0.0.0** onward, the source code of newer releases is no longer published as open source; only the pre-built release binaries are available in the Releases section.
+
+> ⏳ **Note on the Fallback Download Method:** When ZIP download / offline access is not enabled for a recording, the app uses a new fallback method to retrieve session data directly from Adobe Connect servers. Please note that **this method is slower than direct ZIP download and takes noticeably longer to finish.**
 
 > 🚫 **Support & Bug Reports:** **Please do not message or call my personal phone number under any circumstances.** Report all issues strictly through the [GitHub Issues](https://github.com/HosseinShams00/AdobeConnectDownloader/issues) tab. Thank you.
 
