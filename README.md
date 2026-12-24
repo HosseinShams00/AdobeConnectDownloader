@@ -30,6 +30,16 @@
 
 این برنامه مخصوص دانلود فایل‌هایی است که توسط **Adobe Connect** ساخته می‌شود و برای دانشجویان، اساتید و کارمندانی طراحی شده که می‌خواهند جلسات ضبط‌شده را بدون نیاز به ضبط صفحه و با بالاترین کیفیت ذخیره کنند.
 
+## ⚖️ هدف از ساخت و سلب مسئولیت
+
+این برنامه **صرفاً جهت کمک به دانشجویان** ساخته شده است. هدف از طراحی آن، کمک به افرادی است که با توجه به شرایط نامناسب اینترنت، نیاز به تماشای سریع‌تر کلاس‌ها یا مشاهدهٔ آفلاین جلسات ضبط‌شدهٔ خود دارند.
+
+> ⚠️ **مسئولیت استفاده:** هرگونه استفادهٔ نادرست یا سوءاستفاده از این برنامه، بر عهدهٔ خود کاربر است و سازنده هیچ‌گونه مسئولیتی در قبال آن ندارد.
+
+> 🔒 **وضعیت سورس‌کد:** از نسخهٔ **2.0.0.0** به بعد، سورس‌کد نسخه‌های جدیدتر برنامه به‌صورت متن‌باز (Open Source) منتشر **نمی‌شود** و صرفاً فایل‌های پابلیش‌شده (آمادهٔ اجرا) در بخش Releases در دسترس خواهند بود.
+
+> 🚫 **گزارش مشکل و پشتیبانی:** **همچنین خواهشا از پیام دادن و تماس گرفتن با شماره ی شخصی بنده خود داری کنید و صرفا از طریق تب issues ثبت مشکل کنید با تشکر** — [ثبت مشکل در تب Issues](https://github.com/HosseinShams00/AdobeConnectDownloader/issues)
+
 ---
 
 ## ✨ ویژگی‌ها
@@ -69,6 +79,8 @@
 > **اگر برای اولین بار** برنامه را نصب می‌کنید، علاوه بر فایل اجرایی اصلی، باید فایل **`Adobe.Connect.Downloader.Tools.rar`** را نیز از [صفحه Releases](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) دانلود کنید.
 > پس از دانلود، محتویات آن را در **همان پوشه‌ای که فایل `exe` برنامه قرار دارد** اکسترکت کنید.
 >
+> *(در نسخهٔ **3.0.0.0** به بعد، اگر این فایل‌ها کنار برنامه نباشند، برنامه با **تأیید خود شما** فایل `Adobe.Connect.Downloader.Tools.rar` را از گیت‌هاب دانلود و استخراج می‌کند.)*
+>
 > **اگر صرفاً برنامه را به‌روزرسانی کرده‌اید**، نیازی به دانلود مجدد این فایل نیست و همان نسخه قبلی کافی است — مگر اینکه در یادداشت‌های نسخه جدید به‌صراحت اعلام شده باشد.
 
 > ⚠️ **توجه:** قبل از استفاده، حتماً این بخش از راهنما را بخوانید 👇
@@ -81,23 +93,20 @@
 
 ### مرحله ۱ — افزودن لینک کلاس
 
-پس از اجرای برنامه، روی دکمه **`Add +`** کلیک کنید.
+پس از اجرای برنامه، لینک جلسهٔ ضبط‌شده را مستقیم در نوار بالای صفحه پیست کرده و روی **`افزودن به صف`** کلیک کنید.
 
-![مرحله ۱](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
+![مرحله ۱ - صفحهٔ اصلی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
 
-در پنجره باز شده:
-- **File Name:** نام دلخواه برای فایل خروجی
-- **Url or path file:** لینک جلسه ضبط‌شده یا مسیر فایل ZIP موجود
-- **Save in:** پوشه ذخیره‌سازی
+اگر می‌خواهید **نام سفارشی**، **پوشهٔ ذخیره‌سازی**، گزینهٔ **نادیده گرفتن SSL نامعتبر** یا **افزودن ZIP محلی** را تنظیم کنید، روی دکمهٔ **`گزینه‌ها`** کلیک کنید:
 
 لینک باید شبیه این باشد:
 ```
 http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 ```
 
-![مرحله ۱ - فرم](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
+![مرحله ۱ - گزینه‌های پیشرفته](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
 
-سپس روی **`Submit`** کلیک کنید.
+سپس روی **`افزودن به صف`** کلیک کنید.
 
 ---
 
@@ -107,31 +116,33 @@ http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 
 **چطور بفهمیم نیاز داریم؟** لینک را در مرورگر Incognito باز کنید — اگر محتوا نمایش داده شد نیازی نیست؛ اگر خطای دسترسی داد، این مرحله را انجام دهید:
 
-از منوی **`Tools`** گزینه **`External Login Browser`** را انتخاب کنید.
+از نوار بالای برنامه روی دکمهٔ **`ورود خارجی`** کلیک کنید.
 
-![مرحله ۲ - منو](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
+![مرحله ۲ - دکمه ورود خارجی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
 
-در پنجره مرورگر باز شده:
-1. به سایت دانشگاه/سازمان خود بروید و **لاگین** کنید
-2. پس از ورود موفق روی **`Collect Data`** کلیک کنید
+در پنجره مرورگر داخلی باز شده:
+1. آدرس سایت دانشگاه/سازمان خود را وارد کرده، روی **`رفتن`** کلیک کنید و **لاگین** کنید
+2. پس از ورود موفق روی **`جمع‌آوری کوکی‌ها`** کلیک کنید
 
-![مرحله ۲ - مرورگر](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
+![مرحله ۲ - مرورگر ورود خارجی](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
 
 ---
 
-### مرحله ۳ — شروع پردازش (Process Queue)
+### مرحله ۳ — شروع پردازش (پردازش صف)
 
-پس از افزودن همه لینک‌ها به صف، روی **`Process Queue`** کلیک کنید.
+پس از افزودن همه لینک‌ها به صف، روی **`پردازش صف`** کلیک کنید.
 
-برنامه می‌پرسد:
+وضعیت پیشرفت، مراحل (دانلود، PDF، صدا و ویدیو)، گزارش فعالیت و دکمه‌های **باز کردن پوشه / پخش** مستقیماً روی کارت هر جلسه نمایش داده می‌شوند:
 
-![مرحله ۳](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
+![مرحله ۳ - پردازش صف](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
 
-| گزینه | توضیح |
-|-------|-------|
-| **Yes** | هر فایل بلافاصله پس از دانلود پردازش و تبدیل می‌شود |
-| **No** | ابتدا همه فایل‌ها دانلود، سپس یکی یکی پردازش می‌شوند |
-| **Cancel** | لغو عملیات |
+---
+
+### حالت سرامیک تیره و ابزارهای سریع
+
+در بخش **ابزارهای سریع** پایین صفحه می‌توانید به **لینک ZIP**، **دانلود PDF**، تبدیل **FLV → MP4 / MP3** و بررسی ابزارها دسترسی داشته باشید و از نوار بالا تم **سرامیک روشن / تیره** را تغییر دهید:
+
+![حالت سرامیک تیره و ابزار دریافت لینک ZIP](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image6.png)
 
 ---
 
@@ -184,6 +195,16 @@ http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 
 This program is designed for downloading files created by **Adobe Connect** — ideal for students, professors, and employees who want to save recorded sessions at full quality, without screen recording.
 
+## ⚖️ Purpose & Disclaimer
+
+This application is built **solely to help students** — especially those who need to watch recorded classes under poor internet conditions, review lectures at faster speeds, or view their recorded sessions offline.
+
+> ⚠️ **User Responsibility:** Any misuse of this program is strictly the responsibility of the user, and the author assumes no liability for improper use.
+
+> 🔒 **Source Code Availability:** Starting from version **2.0.0.0** onward, the source code of newer releases is no longer published as open source; only the pre-built release binaries are available in the Releases section.
+
+> 🚫 **Support & Bug Reports:** **Please do not message or call my personal phone number under any circumstances.** Report all issues strictly through the [GitHub Issues](https://github.com/HosseinShams00/AdobeConnectDownloader/issues) tab. Thank you.
+
 ---
 
 ## ✨ Features
@@ -223,6 +244,8 @@ In Adobe Connect, audio, webcam, screen share, and PDFs are transmitted as separ
 > **First-time users** must download the **`Adobe.Connect.Downloader.Tools.rar`** file from the [Releases page](https://github.com/HosseinShams00/AdobeConnectDownloader/releases/latest) in addition to the main executable.
 > Extract its contents into **the same folder where the `exe` file is located**.
 >
+> *(Starting from **v3.0.0.0**, if these files are missing, the app can automatically download and extract `Adobe.Connect.Downloader.Tools.rar` from GitHub **with your explicit confirmation**.)*
+>
 > **If you are only updating the program**, there is no need to re-download this file — your existing copy is sufficient, unless the release notes explicitly state otherwise.
 
 > ⚠️ **Note:** Please read this section before use 👇
@@ -235,23 +258,20 @@ Note that in some cases, when your instructor starts teaching using tools like a
 
 ### Step 1 — Add a Class Link
 
-Launch the program and click **`Add +`**.
+Launch the program, paste your recorded session link directly into the top command bar, and click **`Add to Queue`**.
 
-![Step 1](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
+![Step 1 - Main Window](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image1.png)
 
-In the dialog:
-- **File Name:** your desired output name
-- **Url or path file:** the recorded session link or path to an existing ZIP
-- **Save in:** output folder
+To set a **custom file name**, **save folder**, **Ignore invalid SSL**, or add a **local ZIP**, click **`Options`**:
 
 The link should look like:
 ```
 http://Your-Site-Domain/XXXXXXX/?session=XXXXXXXXXXXXXX&proto=true
 ```
 
-![Step 1 - Form](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
+![Step 1 - Options Drawer](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image2.png)
 
-Click **`Submit`**.
+Click **`Add to Queue`**.
 
 ---
 
@@ -261,15 +281,15 @@ If the session link requires authentication, use this feature.
 
 **How to check:** Open the link in an Incognito window — if content loads, you don't need this. If access is denied, proceed:
 
-Go to **`Tools`** → **`External Login Browser`**.
+Click **`External Login`** in the top hero bar.
 
-![Step 2 - Menu](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
+![Step 2 - External Login Button](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image3.png)
 
-In the browser window:
-1. Navigate to your university/organization site and **log in**
-2. After successful login, click **`Collect Data`**
+In the built-in browser window:
+1. Enter your university/organization URL, click **`Navigate`**, and **log in**
+2. After successful login, click **`Collect Cookies`**
 
-![Step 2 - Browser](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
+![Step 2 - External Login Browser](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image4.png)
 
 ---
 
@@ -277,15 +297,17 @@ In the browser window:
 
 After adding all links, click **`Process Queue`**.
 
-The program will ask:
+Live progress, pipeline stages (Download, PDF, Audio, Video), activity feed, retry badge, and **Open Folder / Play** buttons appear right inside each queue card:
 
-![Step 3](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
+![Step 3 - Live Queue Processing](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image5.png)
 
-| Option | Description |
-|--------|-------------|
-| **Yes** | Each file is processed immediately after download |
-| **No** | All files download first, then processed one by one |
-| **Cancel** | Cancel the operation |
+---
+
+### Dark Ceramic Theme & Quick Tools
+
+Use the **Quick Tools** dock at the bottom for **ZIP Link**, **PDF Export**, **FLV → MP4 / MP3** conversions, and tool checks, and switch between **Light Pearl / Dark Ceramic** themes from the top bar:
+
+![Dark Ceramic Theme and ZIP Link Modal](https://raw.githubusercontent.com/HosseinShams00/AdobeConnectDownloader/main/docs/image6.png)
 
 ---
 
